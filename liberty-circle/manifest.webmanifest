@@ -1,0 +1,9 @@
+{
+ "name": "Liberty Circle",
+ "short_name": "Liberty Circle",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#14170f",
+ "theme_color": "#0b1016",
+ "description": "Private, encrypted preparedness and group app for family, friends and We the People."
+}

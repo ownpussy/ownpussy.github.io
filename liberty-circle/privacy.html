@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<title>Liberty Circle: Privacy Policy</title>
+<style>
+:root{--bg:#0a0e13;--panel:#141b24;--line:rgba(150,180,210,.2);--fg:#eef3f8;--dim:#9aabbd;--acc:#35e0b5;--acc2:#5cb8ff}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:calc(1rem + env(safe-area-inset-top)) 1rem calc(2.2rem + env(safe-area-inset-bottom))}
+h1{font-size:1.55rem;line-height:1.25;margin:.2rem 0 .6rem}
+h2{font-size:1.12rem;line-height:1.3;margin:1.45rem 0 .4rem;color:var(--acc)}
+a{color:var(--acc2)}
+p,li{margin:.45rem 0}
+ul,ol{padding-left:1.2rem}
+.note{color:var(--dim);font-size:.92rem}
+table{width:100%;border-collapse:collapse;display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:.92rem}
+th,td{border-bottom:1px solid var(--line);padding:.45rem .4rem;text-align:left;vertical-align:top}
+th{color:var(--dim);font-weight:600}
+footer{margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--dim)}
+footer a{margin:0 .15rem}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.86em}
+</style></head><body><main>
+<h1>Liberty Circle: Privacy Policy</h1>
+<p><strong>Draft for review. Not legal advice.</strong> A Colorado attorney should review this before it is posted.</p>
+<p><strong>Effective date:</strong> [________] <strong>Operated by:</strong> [Owner name] ("we," "us," "our") <strong>Contact:</strong> [contact email]</p>
+<h2>1. Summary</h2>
+<p>Liberty Circle is built to keep your information on your own device. We do not run a central server or database for the App, and we do not use advertising or analytics trackers. Some features send information from your device directly to third-party services, such as public message relays, camera providers, and map providers. This policy explains what happens to information when you use Liberty Circle.</p>
+<h2>2. Information stored on your device</h2>
+<p>The App stores the following in your browser or app storage on your device, encrypted where noted:</p>
+<ul><li>your username, display name, and cryptographic keys (encrypted with your code);</li><li>your circles, contacts, group membership, and invite records;</li><li>chat messages, posts, board items, plans, lists, skills, and household details you enter (which can include the ages of household members, used only for supply planning);</li><li>saved addresses you add, and your location history or last known location if the App keeps it;</li><li>your settings and preferences, including location-sharing rules and Ghost mode;</li><li>feedback you write in the App. Feedback is saved on your device. [Update this if feedback delivery to a server is turned on later.]</li></ul>
+<p>We cannot see this information. If you clear your browser data, uninstall the App, or lose your device or code, this information may be lost and we cannot recover it.</p>
+<h2>3. Location</h2>
+<ul><li>The App asks for location permission only after explaining why. Your location is used to show where you are on the map and distances to rally points.</li><li><strong>Location sharing is off by default.</strong> If you turn it on, your location is encrypted on your device and sent through public relays only to the people or circles you choose, for the time you choose. Ghost mode stops sharing.</li><li>Check-ins and SOS messages can include your coordinates if you choose to send them.</li><li>If you use the opt-in public discovery feature ("Assembly"), public cards include only a coarse area (about 40 to 150 km across), never your exact location.</li><li>You can turn off location permission in your browser or phone settings at any time.</li></ul>
+<p>Do not share anyone else's location without their consent.</p>
+<h2>4. Messages, posts, and public relays</h2>
+<p>Group chat, posts, invites, join requests, and shared locations or addresses travel through public Nostr relay servers run by independent third parties: relay.damus.io, nos.lol, relay.primal.net, and offchain.pub. Contents are encrypted on your device (end-to-end). However:</p>
+<ul><li>Relays store the encrypted messages along with metadata such as public keys, timestamps, and tags. Anyone can read metadata from a public relay, and relays may log IP addresses of connecting devices under their own policies.</li><li>Messages on public relays can be copied and <strong>may be impossible to delete</strong>, even if you delete them in the App.</li><li>People you share with can save, copy, or screenshot what they receive.</li></ul>
+<p>Anonymous posts hide your name from other members, but they still travel through the same relays.</p>
+<h2>5. Information sent to third-party services</h2>
+<p>When you use certain features, your device contacts third parties directly. Like any internet request, this reveals your IP address, browser or device type, and the time of the request to that service:</p>
+<table><tr><th>Feature</th><th>Service</th><th>What is sent</th></tr><tr><td>Hosting the App</td><td>The web hosting provider (Grok Build / Cursor app hosting)</td><td>Standard web server logs, such as IP address and requested files, under the host's policies</td></tr><tr><td>Chat, posts, invites</td><td>Public Nostr relays listed above</td><td>Encrypted messages and metadata</td></tr><tr><td>Traffic and river cameras</td><td>State DOTs, city agencies, and USGS camera servers</td><td>Requests for camera images or video in the area you view</td></tr><tr><td>Map backgrounds</td><td>USGS The National Map, RainViewer</td><td>Requests for map tiles for the area you view</td></tr><tr><td>Address lookup</td><td>OpenStreetMap Nominatim</td><td>The address you type, or coordinates for reverse lookup</td></tr><tr><td>Directions</td><td>Apple Maps or Google Maps, only if you tap directions</td><td>The destination</td></tr><tr><td>Weather and hazard layers</td><td>U.S. National Weather Service, NOAA, FEMA, NIFC, and similar public feeds</td><td>Requests for data in the area you view</td></tr></table>
+<p>We do not control these third parties. Their own privacy policies apply.</p>
+<h2>6. Camera images</h2>
+<p>Camera images are public road and river cameras operated by government agencies. The App shows them live from the agencies' servers and does not record or store them. Liberty Circle does not use facial recognition or identify people in camera images.</p>
+<h2>7. Age</h2>
+<p>Liberty Circle is for people who are at least 18 years old. People under 18 may not use the App, create an account, or join a circle. We do not knowingly allow anyone under 18 to do so. Household lists stored on a device may include the ages of family members for supply planning, and those lists stay on that device. If you believe someone under 18 has used the App, contact [contact email].</p>
+<h2>8. How we use and share information</h2>
+<p>We do not sell or share personal information for advertising, and we do not use it for targeted advertising. We do not create profiles of users. We may disclose information if required by law, but because we do not hold your App data on our servers, we generally have nothing to provide.</p>
+<h2>9. Your choices and rights</h2>
+<ul><li>You can view, change, or delete data stored on your device in the App or by clearing app or browser storage.</li><li>You can turn off location sharing or use Ghost mode at any time.</li><li>You can leave a circle or mute members.</li><li>Depending on where you live, you may have rights to access, correct, delete, or obtain a copy of personal information. Because we do not store your App data, most requests can be handled on your device. For any other request, contact [contact email]. We will not discriminate against you for exercising privacy rights.</li><li><strong>Do Not Track:</strong> The App does not track users across websites. We are not aware of a standard response to browser "Do Not Track" signals.</li></ul>
+<h2>10. California notice</h2>
+<p>This policy describes the categories of personal information involved (identifiers such as username and device IP address seen by third parties, geolocation, and user content), the sources, purposes, and the third parties involved, as described above. We have not sold or shared personal information in the past 12 months.</p>
+<h2>11. Security</h2>
+<p>The App encrypts stored data and messages using standard cryptography, and content is protected by the App's security settings. No system is perfectly secure. Protect your device, code, and invite links.</p>
+<h2>12. Future features</h2>
+<p>If we add donations, payments, a Supporter tier, accounts on a server, or feedback delivery, we will update this policy before those features launch. Payment processors would handle payment details under their own policies.</p>
+<h2>13. Changes</h2>
+<p>We may update this policy. We will change the effective date above and, where practical, show a notice in the App.</p>
+<h2>14. Contact</h2>
+<p>[Owner name] [contact email]</p>
+<footer><a href="index.html">App</a> · <a href="terms.html">Terms of Use</a> · <b>Privacy Policy</b> · <a href="credits.html">Camera &amp; map credits</a><p class="note">Acceptance version: 2026-12-17. Bracketed placeholders are waiting for the owner.</p></footer>
+</main></body></html>

@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="dark light">
+<title>Liberty Circle: get the app</title>
+<style>
+:root{--bg:#04060a;--p:#0b0f15;--l:rgba(190,208,230,.18);--fg:#eaf2fa;--d:#9db0c4;--a:#4fd8ff;--w:#ffb224}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:44rem;margin:0 auto;padding:calc(1.5rem + env(safe-area-inset-top)) 1.1rem 3rem}
+h1{font-weight:300;letter-spacing:.12em;text-transform:uppercase;font-size:1.35rem;margin:.2rem 0 .3rem}
+.tag{font:600 .7rem/1 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.2em;color:var(--w)}
+.card{background:var(--p);border:1px solid var(--l);border-radius:16px;padding:1rem 1.1rem;margin:1rem 0}
+a.btn{display:flex;align-items:center;justify-content:center;gap:.6rem;min-height:60px;border-radius:14px;background:var(--a);color:#001018;font-weight:800;font-size:1.1rem;text-decoration:none;margin:.6rem 0}
+a.btn2{background:transparent;color:var(--a);border:1px solid var(--a);font-weight:700}
+code,.mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.8rem;word-break:break-all;color:var(--d)}
+ol{padding-left:1.3rem}li{margin:.35rem 0}small,.dim{color:var(--d)}h2{font-size:1.05rem;margin:.2rem 0 .4rem}
+.warn{border-color:rgba(255,178,36,.5)}
+@media (min-width:900px){main{max-width:52rem}.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.two .card{margin:0}}
+</style></head><body><main>
+<h1>Liberty Circle</h1>
+<p class="dim">Version 2.8.0. The app opens without a code; the family plan inside it needs your family code.</p>
+<div class="two">
+<section class="card"><h2>Android phone</h2>
+<p role="status" style="display:flex;align-items:center;justify-content:center;min-height:60px;border-radius:14px;border:1px solid var(--a);color:var(--a);font-weight:700;margin:.6rem 0">Android app coming soon</p>
+<p class="dim">The Android install file is not on this site yet. Until it is, open the web app in Chrome and use <b>Add to Home screen</b>.</p></section>
+<section class="card"><h2>iPhone, iPad, laptop</h2>
+<a class="btn btn2" href="index.html">Open the web app</a>
+<ol><li>Open this link in <b>Safari</b> (iPhone) or any modern browser.</li>
+<li>iPhone: tap <b>Share</b> then <b>Add to Home Screen</b> for a full-screen icon.</li>
+<li>Tap <b>Family</b> &gt; <b>Unlock family plan</b> and enter your family code. Tap <b>Locate me</b> and choose <b>Allow While Using</b> to see yourself on the map. Location sharing stays off unless you turn it on.</li>
+<li>There is no App Store version. Bluetooth radio links need the Android app (or a Mac-built iPhone app).</li></ol></section>
+</div>
+<section class="card warn"><h2>Check the files are genuine</h2>
+<p class="dim">Compare these fingerprints with the ones sent to you separately (for example by text). If they differ, do not install.</p>
+<p><b>Android app</b> FamilySafeTerminal.apk (versionCode 260)<br><code>SHA-256 fd240164d5adc233013964094b2263f881e950f25aa1ef5c63a11320551e70b0</code></p>
+<p><b>Web app</b> index.html<br><code>SHA-256 9921fa502c7912cf541ba3525bfefc9444a198fd1e7785f19b7849abe5829815</code></p>
+<p class="dim"><small>On a computer: <code>sha256sum FamilySafeTerminal.apk</code> (Linux), <code>shasum -a 256 FamilySafeTerminal.apk</code> (Mac), <code>certutil -hashfile FamilySafeTerminal.apk SHA256</code> (Windows).</small></p></section>
+<p class="dim"><small>Built 2026-12-16. Debug-signed build for private family use: not reviewed by Google or Apple, not tested on every phone.</small></p>
+<p class="dim"><a href="terms.html">Terms of Use</a> · <a href="privacy.html">Privacy Policy</a> · <a href="credits.html">Camera &amp; map credits</a></p>
+</main></body></html>
